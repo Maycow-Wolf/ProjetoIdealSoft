@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ApiCadastro/ApiCadastro.csproj" />
+  <Project Path="AplicacaoDesktop/AplicacaoDesktop.csproj" />
+</Solution>
